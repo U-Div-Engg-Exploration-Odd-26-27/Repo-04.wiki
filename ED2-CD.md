@@ -42,36 +42,7 @@
 | Generate mechanical motion            | DC motor              | Geared motor                | Stepper motor                    | Servo motor  
 
 
-# Functional Flowchart
 
-## 1. Clean the Floor
-- Store / collect the waste  
-- Remove the dirt  
-- Clean / access under confined spaces  
 
----
-
-## 2. Sense and Monitor
-- Alert user when obstacle is detected  
-- Alert user when bin is full  
-
----
-
-## 3. Supply Operating Power
-- Source of energy  
-
----
-
-## 4. Operate the Bot
-- Stop / Start the machine  
-- Movement of the bot  
-- Generate mechanical motion  
-
----
-
-## 5. Safety
-- Enclose components  
-- Prevent collisions  
-- Portable / compact machine  
-               |
+![Functional Tree](https://github.com/user-attachments/assets/538f2ce3-5f77-4f42-887e-c11a7f19c5e0)
 
