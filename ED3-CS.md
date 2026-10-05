@@ -41,7 +41,6 @@
 |            | Sense and monitor      | —     | Flashing LED lights provide status indication. |
 |            | Safety                 | —     | Push button control and LED indicators improve user safety. |
 
-# Task 3 – Justification for Scores (Design 3)
 
 | Design No. | Objective              | Score | Justification for the Score                                                                 |
 |------------|------------------------|-------|---------------------------------------------------------------------------------------------|
@@ -53,7 +52,6 @@
 
 
 
-# Task 3 – Justification for Scores (Design 4)
 
 | Design No. | Objective              | Score | Justification for the Score                                                                 |
 |------------|------------------------|-------|---------------------------------------------------------------------------------------------|
