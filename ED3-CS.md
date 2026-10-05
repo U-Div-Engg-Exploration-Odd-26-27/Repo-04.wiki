@@ -32,7 +32,6 @@
 |            | Sense and monitor      | 6     | Uses commonly available components such as wheels, motors, battery, switches, and rotating brush. |
 |            | Safety                 | -6    | Simple wheeled mechanism and basic control reduce components and manufacturing complexity, making it economical but less safe. |
 
-# Task 3 – Justification for Scores (Designs 2 to 4)
 
 | Design No. | Objective              | Score | Justification for the Score                                                                 |
 |------------|------------------------|-------|---------------------------------------------------------------------------------------------|
@@ -42,15 +41,26 @@
 |            | Sense and monitor      | —     | Flashing LED lights provide status indication. |
 |            | Safety                 | —     | Push button control and LED indicators improve user safety. |
 
+# Task 3 – Justification for Scores (Design 3)
+
+| Design No. | Objective              | Score | Justification for the Score                                                                 |
+|------------|------------------------|-------|---------------------------------------------------------------------------------------------|
 | **3**      | Cost                   | -9    | Rubber gasket and enclosed cleaning arrangement reduce direct contact with moving parts, improving operational safety. |
 |            | Cleaning efficiency    | -7    | Legged movement and vibration mechanisms complicate operation and maintenance. |
 |            | Supply operating power | -5    | Legged mechanism increases weight and complexity, reducing portability. |
 |            | Sense and monitor      | 6     | Motors, batteries, sensors, and electronics can be selected from standard parts. |
 |            | Safety                 | 6     | Legged mechanism, vibration system, and mobile app control require more components, increasing manufacturing complexity. |
 
+
+
+# Task 3 – Justification for Scores (Design 4)
+
+| Design No. | Objective              | Score | Justification for the Score                                                                 |
+|------------|------------------------|-------|---------------------------------------------------------------------------------------------|
 | **4**      | Cost                   | 9     | Touch sensing and enclosed vacuum-based cleaning reduce direct interaction with moving components, improving safety. |
 |            | Cleaning efficiency    | 7     | Mobile-app control and touch sensing provide convenient operation with reduced manual intervention. |
 |            | Supply operating power | -5    | Vacuum system, filter bag, and extra components increase weight and size, reducing portability. |
-|            | Sense and monitor      | 6     | Vacuum pump, touch sensors, battery, and electronics can be obtained as standard components. |
+|            | Sense and monitor      | 6     | Vacuum pump, touch sensors, battery, and electronics can be obtained from standard components. |
 |            | Safety                 | 6     | Uses standard components and hybrid metal-plastic construction, keeping overall cost controlled. |
+
 
