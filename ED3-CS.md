@@ -62,3 +62,12 @@
 |            | Safety                 | 6     | Uses standard components and hybrid metal-plastic construction, keeping overall cost controlled. |
 
 
+
+![Subsystem Diagram](https://github.com/user-attachments/assets/a7a9f155-7ef6-483e-91c3-445a9cf06815)
+
+
+<img width="463" height="408" alt="image (9)" src="https://github.com/user-attachments/assets/95f33913-3576-4bcf-849c-c24e60486a10" />
+
+<img src="https://github.com/user-attachments/assets/95f33913-3576-4bcf-849c-c24e60486a10" alt="Functional Tree" width="600" />
+
+
