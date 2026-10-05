@@ -1,29 +1,6 @@
 # Activity 2.1 : Functional Clustering  
-## Functional Tree (Floor Cleaning Bot)
 
-### 1. Clean the Floor
-- Store / collect the waste  
-- Remove the dirt  
-- Clean / access under confined spaces  
-
-### 2. Sense and Monitor
-- Alert user when obstacle is detected  
-- Alert user when bin is full  
-
-### 3. Supply Operating Power
-- Source of energy  
-
-### 4. Operate the Bot
-- Stop / Start the machine  
-- Movement of the bot  
-- Generate mechanical motion  
-
-### 5. Safety
-- Enclose components  
-- Prevent collisions  
-- Portable / compact machine  
-
----
+![Diagram](https://github.com/user-attachments/assets/447bda83-835a-46f6-8c91-90f11d4c7078)
 
 # Activity 2.2 : Subsystem List
 
