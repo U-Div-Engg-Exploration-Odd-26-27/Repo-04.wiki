@@ -32,6 +32,10 @@
 |            | Sense and monitor      | 6     | Uses commonly available components such as wheels, motors, battery, switches, and rotating brush. |
 |            | Safety                 | -6    | Simple wheeled mechanism and basic control reduce components and manufacturing complexity, making it economical but less safe. |
 
+# Task 3 – Justification for Scores (Designs 2 to 4)
+
+| Design No. | Objective              | Score | Justification for the Score                                                                 |
+|------------|------------------------|-------|---------------------------------------------------------------------------------------------|
 | **2**      | Cost                   | —     | Uses simple components like microfiber pad, geared motor, push button, and disposable bag; cost is moderate. |
 |            | Cleaning efficiency    | —     | Microfiber pad and extendable arm help clean dust effectively and reach confined spaces. |
 |            | Supply operating power | —     | Powered through corded electrical supply with geared motor, enabling continuous operation without battery limitations. |
