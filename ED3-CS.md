@@ -26,8 +26,8 @@
 
 | Design No. | Objective              | Score | Justification for the Score                                                                 |
 |------------|------------------------|-------|---------------------------------------------------------------------------------------------|
-| **1**      | Cost                   | 18    | Rotating brush and moving mechanism introduce exposed moving parts, lowering safety compared to designs with additional sensing/protection. |
-|            | Cleaning efficiency    | 7     | Remote control, removable bin, and simple wheeled movement make the system easy to operate and maintain. |
+| **1**      | Cost                   | 18    |  Simple wheeled mechanism rotating brush and basuc control system reduce the numebr of components and cost
+|            | Cleaning efficiency    | 7     | Remote control, removable bin, and simple wheeled movement make the system easy to operate and maintain . |
 |            | Supply operating power | 5     | Low-height slim wheeled design makes the bot easy to move and suitable for cleaning under furniture. |
 |            | Sense and monitor      | 6     | Uses commonly available components such as wheels, motors, battery, switches, and rotating brush. |
 |            | Safety                 | -6    | Simple wheeled mechanism and basic control reduce components and manufacturing complexity, making it economical but less safe. |
