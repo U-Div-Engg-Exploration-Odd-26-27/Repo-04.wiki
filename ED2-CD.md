@@ -1,4 +1,3 @@
-# TEAM 4
 
 # TEAM 4
 
