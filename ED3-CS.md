@@ -18,11 +18,11 @@
 | Supply operating power| 5       | (+)      | ....             | (−)      | (−−)     |
 | Sense and monitor     | 6       | (+)      | ....             | (+)      | (+)      |
 | Safety                | 6       | (−)      | ....             | (+)      | (+)      |
-| **Score (+)**         |         | **36**   | ....             | **12**   | **28**   |
+| **Score (+)**         |         | **36**   | ....             | **-12**   | **28**   |
+|**score (-)**           |        |**6**      |....              |**-21**   |**-5**    |
 
 
-
-# Task 3 – Justification for Scores (Designs 1 to 4)
+#Task 3 – Justification for Scores (Designs 1 to 4)
 
 | Design No. | Objective              | Score | Justification for the Score                                                                 |
 |------------|------------------------|-------|---------------------------------------------------------------------------------------------|
