@@ -30,5 +30,39 @@
 | Source of energy                      | Rechargeable battery  | Power cord                  | Replaceable batteries            | Solar panel                 |
 | Start/stop machine                    | Mobile controlled     | Push button                 | Mobile app                       | Touch sensor                |
 | Store the waste                       | Removable bin         | Disposable bag              | Dustbin containers               | Filter bag                  |
-| Generate mechanical motion            | DC motor              | Geared motor                | Stepper motor                    | Servo motor                 |
+| Generate mechanical motion            | DC motor              | Geared motor                | Stepper motor                    | Servo motor  
+
+
+# Functional Flowchart
+
+## 1. Clean the Floor
+- Store / collect the waste  
+- Remove the dirt  
+- Clean / access under confined spaces  
+
+---
+
+## 2. Sense and Monitor
+- Alert user when obstacle is detected  
+- Alert user when bin is full  
+
+---
+
+## 3. Supply Operating Power
+- Source of energy  
+
+---
+
+## 4. Operate the Bot
+- Stop / Start the machine  
+- Movement of the bot  
+- Generate mechanical motion  
+
+---
+
+## 5. Safety
+- Enclose components  
+- Prevent collisions  
+- Portable / compact machine  
+               |
 
