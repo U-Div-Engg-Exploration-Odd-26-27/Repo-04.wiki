@@ -18,6 +18,25 @@
 | 14 | Provision in the bot to collect the waste     | Notify user through buzzer/beep/flashing light if bin gets full          |
 | 15 |                                               |                                                                         |
 
+# Activity 3 : Morphological Chart
+
+| S. No | Sub Function                          | Option 1            | Option 2        | Option 3                 | Option 4                       |
+|-------|---------------------------------------|---------------------|-----------------|--------------------------|--------------------------------|
+| 1     | Remove/clean the dirt from the floor  | Rotating brush      | Vacuum motor    | Microfiber pad           | Sponge                         |
+| 2     | Alert user when obstacle is detected  | Beeping sound       | Flashing LED    | Mobile app alert         | Vibration buzzer               |
+| 3     | Clean/Access under confined spaces    | Low height bot      | Vacuum pipe     | Extendable camera arm    | Telescopic cleaning attachment |
+| 4     | Movement of the bot on floor          | Wheel/gear/DC wheel | Tracked drive   | Legged mechanism         | Hybrid wheel-leg mechanism     |
+| 5     | Source of energy                      | Rechargeable battery| Power cord      | Replaceable batteries    | Solar panel                    |
+| 6     | Start/stop the machine                | Push button         | Remote control  | Mobile app               | Timer switch                   |
+| 7     | Store the waste                       | Removable bin       | Disposable bag  | Dustbin container        | Filter bag                     |
+| 8     | Power/Generate mechanical motion      | DC motor            | Servo motor     | Stepper motor            | Geared motor                   |
+
+
+
+
+
+
+
 
 # Concept Design Comparison
 
