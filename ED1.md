@@ -1,7 +1,6 @@
 # Problem Definition
 Design a fully automated floor cleaning bot that performs dry and wet cleaning without human intervention, adjusting its movement when obstacles are detected.
 
-# Problem Definitions
 
 ## Problem Definition 1.1
 Design and develop a **compact, lightweight, durable, and water-resistant** floor cleaning bot that:
