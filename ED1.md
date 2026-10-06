@@ -1,9 +1,5 @@
 # Problem Definition
- A fully automated floor cleaning bot which  removes the dirt and dust, cleans the floor without any manual labor
-                                                    Or human intervention , its function is to move in all directions to mop the floor and dispense water for efficient cleaning
-.                                                   The bot cleans 10m2 of area within 30 minutes .The DC motor has a voltage of 12V and power of 24W  . It is purpose is to
-                                                    Minimize human effort and it achieves this goal by automatically changing its movement / direction when it detects an
-                                                   Obstacle  . As it should be easy to use the bot does not weigh more than 2kg has a height of 8 cm and a diameter of 30cm
+Design a fully automated floor cleaning bot that performs dry and wet cleaning without human intervention, adjusting its movement when obstacles are detected.
 
 # Problem Definitions
 
