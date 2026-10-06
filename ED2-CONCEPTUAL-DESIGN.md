@@ -26,6 +26,17 @@
 #Morphological chart
 
 ![Alt text](https://github.com/user-attachments/assets/ae2fdf69-2743-4d3e-8177-e950edb444e5)
+| Serial No | Subfunction | Mean 1 | Mean 2 | Mean 3 | Mean 4 |
+|-----------|-------------|--------|--------|--------|--------|
+| 1         |             |        |        |        |        |
+| 2         |             |        |        |        |        |
+| 3         |             |        |        |        |        |
+| 4         |             |        |        |        |        |
+| 5         |             |        |        |        |        |
+| 6         |             |        |        |        |        |
+| 7         |             |        |        |        |        |
+| 8         |             |        |        |        |        |
+
 
 
 
