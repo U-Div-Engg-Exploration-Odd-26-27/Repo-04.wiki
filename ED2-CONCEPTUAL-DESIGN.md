@@ -1,5 +1,5 @@
 
-# TEAM 4
+# FUNCTIONS FROM USER AND DESIGNER PERSPECTIVE
 
 | #  | Functions from User Perspective                  | Functions from Designer Perspective                                      |
 |----|--------------------------------------------------|---------------------------------------------------------------------------|
