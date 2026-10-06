@@ -20,14 +20,8 @@
 | 15 | How will the robot clean automatically? | Vacuum suction for dust, brushes for dirt | Provision to clean through different methods | Usage of suction pipes | Suction pipe inner diameter 25 mm |
 | 16 | What should be the operating voltage and current of the DC motor? | Efficient motor operation | Drive the cleaning mechanism |  | DC motor voltage 12 V, current 2 A |
 | 17 | What would you expect from a machine that helps you clean the floor? | Clean dust, dirt, debris properly without manual work | Clean automatically yet efficiently | Remove all types of dirt |  
-|18  |Will the bot be expensive?|No it will be affordable and budget friendly ||Role play wale part mai we have to add one more question 
-Will the bot be expensive 
-Answer 
-No it will be affordable and budget friendly 
-Objective - To make the bot cost effective 
-Function bhi kuch nhi 
-Constraint mai right 
-The bot is priced between 3000 to 5000
+|18  |Will the bot be expensive?|No it will be affordable and budget friendly | |To make the bot cost effective |The bot is priced between 3000 to 5000
+
 
 
 
