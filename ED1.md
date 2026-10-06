@@ -32,7 +32,7 @@
 # Problem Definition
 
 
-Design a fully automated floor cleaning bot that performs dry and wet cleaning without human intervention, adjusting its movement when obstacles are detected.
+A  lightweight floor cleaning bot that automatically moves  and cleans the dust , detects obstacle .Its goal is to minimize manual labor . An affordable bot which weighs just 2.5 to 3 kgs and is cost efficient
 
 
 ## Problem Definition 1.1
