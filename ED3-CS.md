@@ -66,7 +66,7 @@
 ![Subsystem Diagram](https://github.com/user-attachments/assets/a7a9f155-7ef6-483e-91c3-445a9cf06815)
 
 
-<img width="463" height="408" alt="image (9)" src="https://github.com/user-attachments/assets/95f33913-3576-4bcf-849c-c24e60486a10" />
+<img width="1600" height="1182" alt="WhatsApp Image 2026-11-10 at 23 42 01" src="https://github.com/user-attachments/assets/499c2573-b94b-4145-a87b-0b8c538c51be" />
 
 
 
