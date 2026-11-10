@@ -118,6 +118,7 @@ A floor cleaning bot weighing  2.5kg so that it can easily be lifted , having a 
 <p align="center">
   <img src="./images/deebot-x2-omni.jpeg" width="500" alt="Ecovacs Deebot X2 Omni">
 </p>
+<img width="255" height="213" alt="Screenshot 2026-11-07 150319" src="https://github.com/user-attachments/assets/1370f80f-b67a-4a17-9754-70e0826dc5d9" />
 
 ## Product Specifications
 
@@ -142,3 +143,4 @@ A floor cleaning bot weighing  2.5kg so that it can easily be lifted , having a 
 - **Smart Connectivity:** Wi-Fi and Bluetooth connectivity with smartphone app control.
 
 ---
+
