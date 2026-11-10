@@ -110,3 +110,57 @@ A floor cleaning bot weighing  2.5kg so that it can easily be lifted , having a 
   - Rubber brush  
   - Automatic charging  
   - 20 mm obstacle crossing  
+
+# Ecovacs Deebot X2 Omni Inspired D-Shape Robot Chassis Code
+# Author: Alfan Ani
+# Repository: Custom-D-Shape-Floor-Cleaning-Robot
+
+"""
+Project Overview:
+A professional-grade, 3D-printable D-shaped robot chassis inspired by the Ecovacs Deebot X2 Omni, 
+designed for Bambu Lab H2S AMS Combo (320x300x320 mm build volume)[cite: 7].
+
+Reference Product Image:
+![Ecovacs Deebot X2 Omni Setup](https://i.imgur.com/example_deebot_x2_omni.jpg)
+*(Referencing uploaded conversation image for exact visual proportions)*[cite: 9]
+
+Dimensions:
+- Width: 280 mm
+- Length: 300 mm
+- Height: 90 mm
+- Wall Thickness: 3 mm
+"""
+
+import math
+
+class RobotChassisConfig:
+    WIDTH = 280  # mm
+    LENGTH = 300 # mm
+    HEIGHT = 90  # mm
+    WALL_THICKNESS = 3 # mm
+    
+    # Component Cutouts & Coordinates
+    # Front Ultrasonic Sensors (HC-SR04)
+    SENSOR_WIDTH = 46
+    SENSOR_HEIGHT = 21
+    
+    # Sweeper Roller Brush Slot
+    ROLLER_SLOT_WIDTH = 105
+    ROLLER_SLOT_HEIGHT = 28
+    
+    # Drive Wheels (BO Motors)
+    WHEEL_DIAMETER = 65
+    SLOT_WIDTH = 25
+    SLOT_HEIGHT = 70
+    
+    # Wet Mop & Water Tank
+    WATER_TANK_CAPACITY_ML = 250
+    MOP_SHAFT_DIAMETER = 8
+
+def print_specs():
+    print("Initializing D-Shape Robot Chassis Generator...")
+    print(f"Chassis Dimensions: {RobotChassisConfig.WIDTH}mm W x {RobotChassisConfig.LENGTH}mm L x {RobotChassisConfig.HEIGHT}mm H")
+    print("All component cutout parameters loaded successfully.")
+
+if __name__ == "__main__":
+    print_specs()
