@@ -63,7 +63,6 @@
 
 
 
-![Subsystem Diagram](https://github.com/user-attachments/assets/a7a9f155-7ef6-483e-91c3-445a9cf06815)
 
 
 
