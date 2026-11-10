@@ -79,5 +79,4 @@
 
 
 
-<img src="https://github.com/user-attachments/assets/7b7db5a5-68d5-43bb-b153-e2fadf6bc28e" alt="Subsystem Flow" width="400" />
 
