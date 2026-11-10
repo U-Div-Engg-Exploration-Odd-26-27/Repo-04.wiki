@@ -111,56 +111,36 @@ A floor cleaning bot weighing  2.5kg so that it can easily be lifted , having a 
   - Automatic charging  
   - 20 mm obstacle crossing  
 
-# Ecovacs Deebot X2 Omni Inspired D-Shape Robot Chassis Code
-# Author: Alfan Ani
-# Repository: Custom-D-Shape-Floor-Cleaning-Robot
 
-"""
-Project Overview:
-A professional-grade, 3D-printable D-shaped robot chassis inspired by the Ecovacs Deebot X2 Omni, 
-designed for Bambu Lab H2S AMS Combo (320x300x320 mm build volume)[cite: 7].
+# 1. Ecovacs Deebot X2 Omni
 
-Reference Product Image:
-![Ecovacs Deebot X2 Omni Setup](https://i.imgur.com/example_deebot_x2_omni.jpg)
-*(Referencing uploaded conversation image for exact visual proportions)*[cite: 9]
+<p align="center">
+  <img src="images/deebot-x2-omni.jpeg" width="500" alt="Ecovacs Deebot X2 Omni Robot Vacuum Cleaner">
+</p>
 
-Dimensions:
-- Width: 280 mm
-- Length: 300 mm
-- Height: 90 mm
-- Wall Thickness: 3 mm
-"""
+## Product Specifications
 
-import math
+| Specification | Details |
+|:---|:---|
+| **Model** | Ecovacs Deebot X2 Omni |
+| **Cost** | $1,499.99 |
+| **Dimensions (L × W × H)** | 350 × 353 × 95 mm |
+| **Profile** | Square/D-shaped hybrid design |
+| **Navigation** | Built-in flush LiDAR navigation |
+| **Obstacle Avoidance** | AIVI 3D AI obstacle avoidance |
+| **Dry Cleaning** | Vacuum cleaning system |
+| **Wet Cleaning** | Dual rotating mopping pads |
+| **Connectivity** | Wi-Fi / Bluetooth |
+| **Docking Station** | All-in-one OMNI docking station |
+| **Mop Maintenance** | Hot-water mop pad washing |
 
-class RobotChassisConfig:
-    WIDTH = 280  # mm
-    LENGTH = 300 # mm
-    HEIGHT = 90  # mm
-    WALL_THICKNESS = 3 # mm
-    
-    # Component Cutouts & Coordinates
-    # Front Ultrasonic Sensors (HC-SR04)
-    SENSOR_WIDTH = 46
-    SENSOR_HEIGHT = 21
-    
-    # Sweeper Roller Brush Slot
-    ROLLER_SLOT_WIDTH = 105
-    ROLLER_SLOT_HEIGHT = 28
-    
-    # Drive Wheels (BO Motors)
-    WHEEL_DIAMETER = 65
-    SLOT_WIDTH = 25
-    SLOT_HEIGHT = 70
-    
-    # Wet Mop & Water Tank
-    WATER_TANK_CAPACITY_ML = 250
-    MOP_SHAFT_DIAMETER = 8
+## Key Features
 
-def print_specs():
-    print("Initializing D-Shape Robot Chassis Generator...")
-    print(f"Chassis Dimensions: {RobotChassisConfig.WIDTH}mm W x {RobotChassisConfig.LENGTH}mm L x {RobotChassisConfig.HEIGHT}mm H")
-    print("All component cutout parameters loaded successfully.")
+- **Edge Cleaning:** Square/D-shaped hybrid profile designed for improved edge and corner cleaning.
+- **LiDAR Navigation:** Built-in flush LiDAR system for intelligent navigation.
+- **AI Obstacle Avoidance:** AIVI 3D AI technology for obstacle detection and avoidance.
+- **Dual Mopping System:** Two rotating mopping pads for effective wet cleaning.
+- **Smart Connectivity:** Wi-Fi and Bluetooth connectivity with smartphone app control.
+- **OMNI Docking Station:** Automated maintenance with hot-water mop pad washing.
 
-if __name__ == "__main__":
-    print_specs()
+---
