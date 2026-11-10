@@ -112,10 +112,11 @@ A floor cleaning bot weighing  2.5kg so that it can easily be lifted , having a 
   - 20 mm obstacle crossing  
 
 
+
 # 1. Ecovacs Deebot X2 Omni
 
 <p align="center">
-  <img src="images/deebot-x2-omni.jpeg" width="500" alt="Ecovacs Deebot X2 Omni Robot Vacuum Cleaner">
+  <img src="./images/deebot-x2-omni.jpeg" width="500" alt="Ecovacs Deebot X2 Omni">
 </p>
 
 ## Product Specifications
@@ -131,16 +132,13 @@ A floor cleaning bot weighing  2.5kg so that it can easily be lifted , having a 
 | **Dry Cleaning** | Vacuum cleaning system |
 | **Wet Cleaning** | Dual rotating mopping pads |
 | **Connectivity** | Wi-Fi / Bluetooth |
-| **Docking Station** | All-in-one OMNI docking station |
-| **Mop Maintenance** | Hot-water mop pad washing |
 
 ## Key Features
 
 - **Edge Cleaning:** Square/D-shaped hybrid profile designed for improved edge and corner cleaning.
 - **LiDAR Navigation:** Built-in flush LiDAR system for intelligent navigation.
 - **AI Obstacle Avoidance:** AIVI 3D AI technology for obstacle detection and avoidance.
-- **Dual Mopping System:** Two rotating mopping pads for effective wet cleaning.
+- **Dual Mopping System:** Two rotating mopping pads for wet floor cleaning.
 - **Smart Connectivity:** Wi-Fi and Bluetooth connectivity with smartphone app control.
-- **OMNI Docking Station:** Automated maintenance with hot-water mop pad washing.
 
 ---
