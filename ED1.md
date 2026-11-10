@@ -113,7 +113,7 @@ A floor cleaning bot weighing  2.5kg so that it can easily be lifted , having a 
 
 
 
-# 1. Ecovacs Deebot X2 Omni
+# 4. Ecovacs Deebot X2 Omni
 
 <p align="center">
   <img src="./images/deebot-x2-omni.jpeg" width="500" alt="Ecovacs Deebot X2 Omni">
