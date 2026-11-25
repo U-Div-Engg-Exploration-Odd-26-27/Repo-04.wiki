@@ -8,7 +8,7 @@
 
 <img width="460" height="421" alt="image" src="https://github.com/user-attachments/assets/c27826b3-0775-4f9d-9629-b53c474da864" />
 
-<img width="1178" height="636" alt="image" src="https://github.com/user-attachments/assets/e0f44bd5-64b0-48c8-b915-e84d0f37b7e2" />
+<img width="632" height="557" alt="image" src="https://github.com/user-attachments/assets/dc176089-3871-474d-b9bd-2ff4ff39ce29" />
 
 <img width="632" height="603" alt="image" src="https://github.com/user-attachments/assets/791565d5-1835-497f-ad63-6f1950b8cf8f" />
 
