@@ -1,5 +1,8 @@
 <img width="1330" height="860" alt="image" src="https://github.com/user-attachments/assets/95c00aa6-2ea3-41ab-9d67-2c6b0476105f" />
 
+
+
+Assembled Bot 
 <img width="482" height="442" alt="image" src="https://github.com/user-attachments/assets/0cd121e2-cc73-4a03-8188-473c0464b240" />
 
 <img width="378" height="372" alt="image" src="https://github.com/user-attachments/assets/c056d492-c7c6-445e-ad94-f1136f0342fc" />
@@ -11,6 +14,10 @@
 <img width="632" height="557" alt="image" src="https://github.com/user-attachments/assets/dc176089-3871-474d-b9bd-2ff4ff39ce29" />
 
 <img width="632" height="603" alt="image" src="https://github.com/user-attachments/assets/791565d5-1835-497f-ad63-6f1950b8cf8f" />
+
+<img width="220" height="222" alt="image" src="https://github.com/user-attachments/assets/7380727c-ce37-4b31-b653-116eb2681615" />
+
+
 
 
 
