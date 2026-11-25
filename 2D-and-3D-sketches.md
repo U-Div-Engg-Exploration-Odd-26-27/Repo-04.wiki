@@ -11,6 +11,7 @@ Assembled Bot
 
 <img width="460" height="421" alt="image" src="https://github.com/user-attachments/assets/c27826b3-0775-4f9d-9629-b53c474da864" />
 
+Individual Parts 
 <img width="632" height="557" alt="image" src="https://github.com/user-attachments/assets/dc176089-3871-474d-b9bd-2ff4ff39ce29" />
 
 <img width="632" height="603" alt="image" src="https://github.com/user-attachments/assets/791565d5-1835-497f-ad63-6f1950b8cf8f" />
