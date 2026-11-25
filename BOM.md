@@ -18,28 +18,3 @@ An ESP32-based autonomous floor cleaning and mopping robot equipped with obstacl
 | 10 | **DC Gear Motors** | 12V, 150 RPM (2× Drive, 1× Mop Spinner) | 3 | ₹250 |
 | 11 | **Drive Wheels** | 65 mm diameter | 2 | ₹65 |
 | 12 | **Buck Converter** | DC-DC Step-Down Module (to 5V) | 1 | - |
-
-## ⚙️ System Architecture & Hardware Notes
-
-* **Locomotion:** 2× 150 RPM DC motors paired with 65 mm drive wheels and 2× omnidirectional caster wheels for zero-radius turning.
-* **Scrubbing & Dispensing:** 1× 150 RPM DC motor drives the 295 mm mop head via a 6 mm shaft, while the 12V pump feeds water through 5–10 mm tubing.
-* **Obstacle Avoidance:** 3× Ultrasonic sensors mounted at Front, Left, and Right angles for real-time navigation.
-* **Power & Switching:** 
-  * The **Buck Converter** steps down battery voltage to a regulated **5V** rail to power the ESP32 (`VIN`), ultrasonic sensors, and relay coils.
-  * **5V 2-Channel Relays** control direction/switching for the drive motors, mop motor, and water pump.
-  * *Voltage Note:* Since a 7.4V (2S) Li-ion battery is used to run 12V motors and a 12V pump, they will operate at roughly ~60% rated speed/flow. *(Optional: Use a 3S 11.1V Li-ion pack or a boost converter if full 12V torque and flow rate are required).*
-  * *Logic Level Note:* HC-SR04 `ECHO` pins output 5V; use a simple voltage divider (e.g., 1kΩ + 2kΩ resistors) before connecting to ESP32 3.3V GPIO pins.
-
-## 🚀 Features
-
-- **Autonomous Navigation:** Multi-directional ultrasonic scanning to detect and avoid walls and furniture.
-- **Controlled Water Flow:** Relay-switched water pump to dampen the mop without over-wetting the floor.
-- **Active Rotary Mopping:** Continuous motorized rotation of the 295 mm microfiber mop pad.
-
-## 📂 Repository Structure
-
-```text
-├── firmware/           # ESP32 Arduino / PlatformIO source code
-├── schematics/         # Wiring diagrams and pinout configurations
-├── cad_models/         # Chassis & mop mount 3D print files (if applicable)
-└── README.md           # Project documentation
