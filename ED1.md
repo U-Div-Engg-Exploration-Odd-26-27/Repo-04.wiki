@@ -72,7 +72,7 @@ A **D-shaped floor cleaning bot** designed with the following specifications:
 - **Buzzer Sound Level:** 50 dB for user alerts.
 - **Microfibre Cloth Area:** 683 cm² for efficient cleaning.
 - **Wheel Diameter:** 70mm  for smooth movement.
-- **LED Indicator:** 2 V voltage and 1000 mcd brightness for alerting the user.
+- **water tank:** 100mm*50mm*50mm rectangular box.
 - **Cleaning Capacity:** Efficiently cleans an area of **10 m² within 30 minutes**.
 
 
