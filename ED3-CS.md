@@ -62,7 +62,8 @@
 |            | Safety                 | 6     | Uses standard components and hybrid metal-plastic construction, keeping overall cost controlled. |
 
 
-<img width="1600" height="1182" alt="WhatsApp Image 2026-11-10 at 23 42 01" src="https://github.com/user-attachments/assets/1240f111-b9f7-4142-9c6c-40eabbfa9dd3" />
+<img width="641" height="451" alt="image" src="https://github.com/user-attachments/assets/2bd86978-9b4a-4954-ad83-9d1872bcad7a" />
+
 
 
 <img width="474" height="411" alt="image (14)" src="https://github.com/user-attachments/assets/38e982f4-f0fd-47a9-82e4-3739211c403a" />
