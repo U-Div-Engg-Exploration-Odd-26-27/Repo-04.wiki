@@ -25,7 +25,8 @@
 
 #Morphological chart
 
-![Alt text](https://github.com/user-attachments/assets/ae2fdf69-2743-4d3e-8177-e950edb444e5)
+<img width="769" height="545" alt="image" src="https://github.com/user-attachments/assets/8e6a1ac8-d482-43ca-b3d4-a0c6322daa7d" />
+
 
 
 
