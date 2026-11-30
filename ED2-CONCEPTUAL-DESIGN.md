@@ -41,7 +41,7 @@
 | Movement of the bot                   | Wheeled (2/4 wheels)  | Tracked drive               | Legged mechanism                 | Hybrid (wheels + legs)      |
 | Source of energy                      | Rechargeable battery  | Power cord                  | Replaceable batteries            | Solar panel                 |
 | Start/stop machine                    | Mobile controlled     | Push button                 | Mobile app                       | Touch sensor                |
-| Store the waste                       | Removable bin         | Disposable bag              | Dustbin containers               | Filter bag                  |
+               |
 | Generate mechanical motion            | DC motor              | Geared motor                | Stepper motor                    | Servo motor  
 
 
