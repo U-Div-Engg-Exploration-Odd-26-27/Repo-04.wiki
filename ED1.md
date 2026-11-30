@@ -32,7 +32,7 @@
 # Problem Definition
 
 
-A  lightweight floor cleaning bot that automatically moves  and cleans the dust , detects obstacle .Its goal is to minimize manual labor . An affordable bot which weighs just 2.5 to 3 kgs and is cost efficient
+A  lightweight floor cleaning bot that automatically moves  and cleans the dust ,it also dispenses water and  detects obstacle .Its goal is to minimize manual labor . An affordable bot which weighs just 2.5 to 3 kgs and is cost efficient. The bots dimensions are 310*320*110mm
 
 
 
@@ -67,11 +67,11 @@ An **autonomous floor cleaning bot** that:
 
 A **D-shaped floor cleaning bot** designed with the following specifications:
 - **Weight:** 2.5 kg, making it easy to lift and carry.
-- **Dimensions:** 300 mm × 289 mm × 295 mm, allowing it to clean under confined spaces.
+- **Dimensions:** 310mm × 320 mm × 110 mm, allowing it to clean under confined spaces.
 - **DC Motor Noise Level:** 40 dB for quieter operation.
 - **Buzzer Sound Level:** 50 dB for user alerts.
 - **Microfibre Cloth Area:** 683 cm² for efficient cleaning.
-- **Wheel Diameter:** 65 mm for smooth movement.
+- **Wheel Diameter:** 70mm  for smooth movement.
 - **LED Indicator:** 2 V voltage and 1000 mcd brightness for alerting the user.
 - **Cleaning Capacity:** Efficiently cleans an area of **10 m² within 30 minutes**.
 
