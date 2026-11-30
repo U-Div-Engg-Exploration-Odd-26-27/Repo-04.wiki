@@ -1,6 +1,7 @@
 # Activity 2.1 : Functional Clustering  
 
-![Diagram](https://github.com/user-attachments/assets/447bda83-835a-46f6-8c91-90f11d4c7078)
+<img width="889" height="429" alt="image" src="https://github.com/user-attachments/assets/02c532a5-4f02-4777-b150-6f0b2fa36d35" />
+
 
 # Activity 2.2 : Subsystem List
 
